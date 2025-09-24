@@ -1,0 +1,4 @@
+uproot
+matplotlib
+numpy
+pyyaml

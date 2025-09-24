@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "QuickPlot"
+version = "0.1.0"
+description = "Minimal HEP-style histogram plotting tool using uproot + matplotlib"
+authors = [
+  { name = "Zak Lawrence", email = "zak.lawrence@cern.ch" }
+]
+readme = "README.md"
+license = { text = "MIT" }
+dependencies = [
+  "uproot",
+  "matplotlib",
+  "numpy",
+  "pyyaml",
+]
+
+[project.scripts]
+QuickPlot = "QuickPlot.cli:main"
